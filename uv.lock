@@ -1405,24 +1405,28 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "altair" },
+    { name = "anthropic" },
     { name = "duckdb" },
     { name = "marimo", extra = ["sql"] },
     { name = "matplotlib" },
     { name = "polars" },
     { name = "pyarrow" },
     { name = "pydantic-ai" },
+    { name = "python-dotenv" },
     { name = "requests" },
 ]
 
 [package.metadata]
 requires-dist = [
     { name = "altair", specifier = ">=6.3.0" },
+    { name = "anthropic", specifier = ">=1.9.0" },
     { name = "duckdb", specifier = ">=2.0.0" },
     { name = "marimo", extras = ["sql"], specifier = ">=0.24.2" },
     { name = "matplotlib", specifier = ">=3.11.2" },
     { name = "polars", specifier = ">=2.1.0" },
     { name = "pyarrow", specifier = ">=26.0.0" },
     { name = "pydantic-ai", specifier = ">=2.51.0" },
+    { name = "python-dotenv", specifier = ">=1.2.3" },
     { name = "requests", specifier = ">=2.34.2" },
 ]
 
